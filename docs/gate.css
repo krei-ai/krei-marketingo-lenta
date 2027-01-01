@@ -1,0 +1,18 @@
+/* Slaptažodžio vartai. Kol lenta užrakinta, rodoma tik prisijungimo kortelė. */
+html.framed body{display:none}
+html.unlocking body{visibility:hidden}
+html.locked .shell,html.locked .skip{display:none}
+html:not(.locked) .gate{display:none}
+.gate{min-height:100dvh;display:grid;place-items:center;padding:24px 16px}
+.gate-card{width:100%;max-width:416px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:32px 28px 26px}
+.gate-card img{display:block;margin-bottom:26px}
+.gate-eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ember-ink);margin-bottom:6px}
+.gate-title{font-size:30px;line-height:1.2;margin-bottom:10px}
+.gate-note{color:#433E38;margin-bottom:18px}
+.gate form{display:grid;gap:10px}
+.gate input{width:100%;min-height:46px;padding:9px 14px;border:1px solid #CFC7BC;background:var(--paper)}
+.gate .button{width:100%}
+.gate-error{min-height:24px;color:var(--negative);font-size:15px}
+.gate-fine{color:var(--muted);font-size:14px;margin-top:6px}
+.lock-device{border:0;background:none;padding:0;margin-left:8px;color:var(--muted);text-decoration:underline;text-underline-offset:4px}
+.lock-device:hover{color:var(--ink)}

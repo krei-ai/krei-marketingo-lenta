@@ -1,0 +1,4 @@
+#!/bin/sh
+# Prieš kiekvieną commit patikrina, kad repozitorijoje būtų tik leidžiami failai ir nebūtų nešifruotų duomenų.
+# Įjungti vieną kartą: git config core.hooksPath irankiai/hooks
+exec node "$(git rev-parse --show-toplevel)/irankiai/uzsifruoti.mjs" --failai

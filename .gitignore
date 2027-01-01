@@ -1,0 +1,24 @@
+# Leidžiamų failų sąrašas: viskas, ko čia nėra, į repozitoriją nepatenka.
+# Nešifruoti duomenys ir slaptažodžiai čia nekeliauja jokiu vardu.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/irankiai/
+
+/docs/*
+!/docs/index.html
+!/docs/404.html
+!/docs/app.js
+!/docs/gate.js
+!/docs/gate.css
+!/docs/styles.css
+!/docs/data.enc.js
+!/docs/CNAME
+!/docs/.nojekyll
+!/docs/assets/
+
+/irankiai/*
+!/irankiai/uzsifruoti.mjs
+!/irankiai/pavyzdiniai-duomenys.py
+!/irankiai/hooks/

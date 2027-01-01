@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="lt" class="locked">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#FBFAF8">
+  <title>Marketingo lenta | krei</title>
+  <link rel="icon" type="image/svg+xml" href="assets/krei-mark-tile.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="gate.css">
+  <script src="data.enc.js"></script>
+  <script src="gate.js"></script>
+</head>
+<body>
+  <section id="gate" class="gate" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <img src="assets/krei-lockup.svg" alt="krei" width="145" height="44">
+      <p class="gate-eyebrow">Vidinė lenta</p>
+      <h1 id="gate-title" class="gate-title">Marketingo lenta</h1>
+      <p class="gate-note">Įvesk komandos slaptažodį. Šiame įrenginyje jo daugiau nereikės.</p>
+      <form id="gate-form" autocomplete="off">
+        <label class="sr-only" for="gate-pass">Slaptažodis</label>
+        <input id="gate-pass" type="password" placeholder="Slaptažodis" autocomplete="current-password" autocapitalize="none" spellcheck="false" required>
+        <button class="button primary" type="submit" id="gate-submit">Atidaryti</button>
+        <p class="gate-error" id="gate-error" role="alert"></p>
+      </form>
+      <p class="gate-fine">Duomenys užšifruoti. Be slaptažodžio jų perskaityti negalima.</p>
+      <noscript><p class="gate-fine">Lentai atidaryti reikia įjungti JavaScript.</p></noscript>
+    </div>
+  </section>
+  <a class="skip" href="#main">Pereiti prie rezultatų</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="krei, apžvalga"><img src="assets/krei-lockup.svg" alt="krei" width="145" height="44"></a>
+      <p class="sidebar-title">Marketingo lenta</p>
+      <nav id="navigation" aria-label="Pagrindinė navigacija"></nav>
+      <div class="sidebar-note"><span class="note-rule"></span><p>DI mokymai.<br>Asistentai komandoms.</p><span class="quiet">Demonstracinė lenta</span></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <header class="page-header">
+        <div><h1 id="page-title">Apžvalga</h1><p id="page-subtitle">DI mokymai ir asistentai komandoms</p></div>
+        <span class="demo-label"><span aria-hidden="true"></span>Pavyzdiniai duomenys</span>
+      </header>
+      <section class="period-section" aria-label="Laikotarpio pasirinkimas">
+        <div class="toolbar">
+          <label class="period-select"><span id="calendar-icon" aria-hidden="true"></span><span class="sr-only">Laikotarpis</span><select id="period"><option value="week">Paskutinės 7 dienos</option><option value="previous">Ankstesnės 7 dienos</option><option value="month">Paskutinės 28 dienos</option><option value="today">Šiandien</option><option value="custom">Pasirinktos datos</option></select></label>
+          <details id="custom-period"><summary>Pasirinkti datas</summary><form id="date-form"><label>Nuo<input id="date-from" type="date" required></label><label>Iki<input id="date-to" type="date" required></label><button class="button primary" type="submit">Taikyti</button><p class="date-error" id="date-error" role="alert" hidden></p></form></details>
+          <label class="compare-control"><input id="compare" type="checkbox" checked><span class="switch" aria-hidden="true"></span>Palyginti</label>
+        </div>
+        <div class="period-caption"><strong id="period-range"></strong><span id="comparison-range"></span></div>
+      </section>
+      <div id="content"></div>
+      <p class="page-footnote">Visi skaičiai išgalvoti. Demonstracijos data: 2026-12-04. <button type="button" id="lock-device" class="lock-device">Užrakinti šį įrenginį</button></p>
+      <p id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+    </main>
+  </div>
+</body>
+</html>
